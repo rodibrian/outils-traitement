@@ -1,0 +1,46 @@
+=================================================
+MANUEL D’UTILISATION – OUTILS DE TRAITEMENT OCTAVE
+=================================================
+
+A. Introduction
+---------------
+Ce programme, développé en Octave, regroupe plusieurs outils de traitement de matrices et de signaux.
+Il est destiné aux étudiants en mathématiques et informatique pour faciliter les calculs et visualisations.
+
+B. Guide d’utilisation
+----------------------
+1. Lancer le programme
+   - Ouvrir le script `main.m` dans Octave.
+   - Exécuter pour accéder à l’interface principale.
+
+2. Fonctionnalités principales
+   - Traitement des matrices :
+       • Addition, soustraction, multiplication
+       • Déterminant, rang, trace, transposée
+       • Inversion, diagonalisation, valeurs propres
+       • Résolution de systèmes linéaires
+       • Décompositions (QR, Cholesky, SVD)
+   - Traitement des signaux :
+       • Tracé de fonctions
+       • Transformée de Fourier et inverse
+       • Distribution de Dirac
+       • Fonctions échelon et signe
+   - Manuel d’aides et bouton “À propos”.
+
+3. Manipulation
+   - Choisir une fonctionnalité via les boutons ou le menu.
+   - Entrer les dimensions/valeurs demandées.
+   - Cliquer sur l’opération souhaitée pour afficher le résultat.
+
+C. Bonnes pratiques
+-------------------
+- Ne pas surcharger Octave (exécution parfois lente).
+- Laisser la fenêtre dans sa taille par défaut.
+- Vérifier les dimensions des matrices pour éviter les erreurs.
+
+D. À propos
+-----------
+Projet académique réalisé en Octave (M1 Génie Informatique).
+Auteur : Rodi brian
+Enseignant : Mr RAHANJAINA  
+Année : 2019-2020
